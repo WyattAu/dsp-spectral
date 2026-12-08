@@ -1,10 +1,10 @@
 # dsp-spectral
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Spectral audio analysis and restoration: STFT/ISTFT, mel/MFCC features, spectral gating, HPSS source separation. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [dsp-spectral](https://docs.rs/dsp-spectral): v?, 
+- [dsp-spectral](https://docs.rs/dsp-spectral): v0.1.1, Spectral audio analysis and restoration: STFT/ISTFT, mel/MFCC features, spectral gating, HPSS source separation
 
 ## Docs
 
