@@ -14,3 +14,4 @@ jobs:
       embedded: true
       wasm: true
       runs-on: kit-rust # kit-fj-v1 adopt r2
+# pilot final 1511
