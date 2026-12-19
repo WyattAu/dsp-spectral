@@ -23,3 +23,4 @@ jobs:
 # solo re-run 0729
 # post-disk-fix rerun 1535
 # post-reboot verification 0218
+# coverage/semver verification 0412
