@@ -48,3 +48,5 @@ undocumented_unsafe_blocks = "deny"
 [profile.release]
 lto = "fat"
 codegen-units = 1
+[profile.test]
+overflow-checks = true

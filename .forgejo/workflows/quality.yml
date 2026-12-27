@@ -10,6 +10,7 @@ jobs:
     uses: wyatt_admin/engineering-standards/.forgejo/workflows/rust-kit.yml@kit-fj-v2
     with:
       depth: deep
+      runner: kit-rust
       tier: a
       all-features: true
       embedded: true
