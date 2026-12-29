@@ -10,3 +10,18 @@ notes = "WyattAu estate first-party L0 crate (biquads, FFT, windows); this crate
 criteria = "safe-to-deploy"
 version = "0.1.0"
 notes = "WyattAu estate first-party L1 crate (spectral audio analysis and restoration); reviewed as the original in-tree implementation."
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
